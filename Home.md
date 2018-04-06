@@ -4,7 +4,9 @@ The days of war were past, a whole twenty years to be precise. That might not se
  With his skills he then opened up a shop in the town of Leba, western Vriskarri. Times were happy for the Jaso family for several seasons after the war. That was until his wife and oldest son were robbed and murdered, for a measly amount of money, the amount it would cost for a couple meals. Igon was devastated on hearing the grave news, but knew he had to continue moving on, for he still had one of his family left, his baby daughter, Katalin, although it wouldn’t last. 
 He raised Katalin for over a decade not allowing anyone to harm her. That wouldn’t be enough, as she caught a dangerous illness and passed on before month's end.
 
-JBox2D library will not be included in the repository. To get it in your project in Intellij:
+JBox2D library will not be included in the repository.
+
+To get the library into your project in Intellij:
 File -> Project Structure -> Libraries -> click the green plus icon at the top -> From Maven -> in the text box at the top, type in "JBox2D" and click the search icon on the right -> when it's done searching, click the drop-down icon and select the most recent version before the SNAPSHOT -> check "Download to:", "Transitive dependencies", and "JavaDocs" -> click OK
 
 JBox2D Documentation:
