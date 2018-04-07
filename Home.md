@@ -7,5 +7,8 @@ He raised Katalin for over a decade not allowing anyone to harm her. That wouldn
 JBox2D JavaDoc page:
 http://trentcoder.github.io/JBox2D_JavaDoc/apidocs/
 
+JBox2D examples:
+https://github.com/OskarVeerhoek/YouTube-tutorials/tree/master/src/episode_31
+
 README.md displayed on emo website:
 https://magyk81.github.io/Droserogis/
